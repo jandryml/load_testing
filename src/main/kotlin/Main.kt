@@ -16,6 +16,7 @@ fun main() = runBlocking {
     // CHANGE ME
     val baseUrl = System.getenv("BROKER_REPORTING_API_BASE_URL")
     val authToken = System.getenv("AUTH_TOKEN")
+    val baseUrl = System.getenv("API_BASE_URL")
     val startPage = System.getenv("START_PAGE")?.toIntOrNull() ?: 1
     val endPage = System.getenv("END_PAGE")?.toIntOrNull() ?: 31
     val parallelism = System.getenv("PARALLELISM")?.toIntOrNull() ?: 10
